@@ -1,6 +1,6 @@
 # no-ai-voice
 
-Rules that stop Claude and ChatGPT writing like AI.
+Rules to stop Claude and ChatGPT writing like AI.
 
 ## Claude Code
 
@@ -28,7 +28,7 @@ Restart Claude Code afterwards.
 
 Copy [SHORT.md](SHORT.md) into your settings:
 
-- Claude.ai: Settings, Profile, personal preferences
+- Claude.ai: Settings, personal preferences
 - ChatGPT: Settings, Personalization, Custom instructions
 
 For a Claude.ai project, paste [RULES.md](RULES.md) into the project instructions instead.
