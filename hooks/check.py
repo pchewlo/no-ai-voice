@@ -13,12 +13,12 @@ HOME = os.path.expanduser("~")
 COPY_EXT = (".html", ".htm", ".md", ".mdx", ".txt")
 
 PATTERNS = [
-    # "Fuel, not reactor design, sets the pace"
+    # "Price, not features, decides the sale"
     (r",\s+not\s+[^,.;:\n]{1,40},", "'X, not Y' contrast"),
     # "isn't X, it's Y" / "It's not X. It's Y"
     (r"\b(?:isn't|is not|aren't|wasn't|it's not|its not)\b[^.\n]{0,60}[,;:.—–-]\s*(?:it's|it is|they're|this is|that's)\b", "'not X, it's Y' contrast"),
     (r"\bnot\s+(?:just|only|merely)\b[^.\n]{0,60}\bbut\b", "'not just X but Y'"),
-    # "slip on fuel before they slip on licensing"
+    # "fail on cost before they fail on design"
     (r"\b(\w+) on [\w-]+ before (?:they|it|we|you) \1 on\b", "aphoristic closing line"),
     (r"\b(?:breaks|confirms|proves) (?:it|us wrong) (?:by|if)\b", "clipped invented label"),
     (r"\bbinding constraint\b", "consultant jargon"),
